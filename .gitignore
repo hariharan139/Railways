@@ -1,0 +1,7 @@
+# Environment files
+backend/.env
+backend/config.env
+
+# Node modules
+node_modules/
+frontend/node_modules/
